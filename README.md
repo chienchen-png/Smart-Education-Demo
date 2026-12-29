@@ -1,5 +1,11 @@
 # 智塾·光华 | Smart Education
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![ECharts 5.4.3](https://img.shields.io/badge/ECharts_5.4.3-AA344D?style=flat&logo=apacheecharts&logoColor=white)
+![Frontend Demo](https://img.shields.io/badge/Status-Frontend_Demo-2563EB)
+
 **一个面向高校学生的个人知识图谱与 AI 学习助手原型。**
 
 给一家新能源汽车企业估值，应该翻哪门课的笔记？《投资银行学》讲估值方法，《公司金融》讲资本成本，《宏观经济学》解释利率变化。资料按课程保存，真正要解决的问题却跨越了课程边界。
